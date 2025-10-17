@@ -1,0 +1,84 @@
+/* Course.module.css */
+
+.courseContent {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: Arial, sans-serif;
+}
+
+.pageHeader {
+  background-color: #007bff;
+  color: white;
+  padding: 20px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px 8px 0 0;
+  margin-bottom: 20px;
+}
+
+.pageHeader h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.btnBack {
+  background-color: #ff9800;
+  color: white;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.btnBack:hover {
+  background-color: #e68a00;
+}
+
+.sectionBox {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.sectionBox h2 {
+  color: #007bff;
+  font-size: 1.3rem;
+  margin-top: 0;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.sectionBox p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.btnPrimary {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.btnPrimary:hover {
+  background-color: #218838;
+}
+
+.btnMorado {
+  background-color: #6f42c1;
+}
+
+.btnMorado:hover {
+  background-color: #5936a2;
+}
